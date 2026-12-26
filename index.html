@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to get a crypto wallet statement for USDT (TRC-20), PDF or CSV</title>
+<meta name="description" content="Three ways to get a statement of your USDT transfers on TRON: a free export, tax software, or a ready PDF. You only need your public wallet address.">
+<style>
+:root{--ink:#1b2430;--soft:#56616f;--line:#dfe3e8;--bg:#fbfaf7;--card:#fff;--go:#0b6b4f}
+@media (prefers-color-scheme:dark){:root{--ink:#e9ecef;--soft:#a7b0ba;--line:#333b45;--bg:#14181d;--card:#1b2128;--go:#58c9a3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1,h2,h3,.btn,small,figcaption,th{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+h1{font-size:clamp(1.75rem,5vw,2.4rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 1rem}
+h2{font-size:1.35rem;line-height:1.3;margin:2.75rem 0 .5rem}
+h3{font-size:1.02rem;margin:1.6rem 0 .2rem}
+p,ol,ul{margin:.6rem 0}
+a{color:var(--go)}
+.lead{font-size:1.12rem}
+.warn{border-left:4px solid #d98200;padding:.15rem 0 .15rem 1rem;margin:1.5rem 0}
+.wrap{overflow-x:auto;margin:1.5rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem .6rem 0;border-bottom:1px solid var(--line)}
+.btn{display:inline-block;background:var(--go);color:var(--bg);text-decoration:none;font-weight:600;font-size:1rem;padding:.7rem 1.15rem;border-radius:6px;margin:.6rem 0}
+figure{margin:1.75rem 0}
+img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff}
+figcaption,small{color:var(--soft);font-size:.86rem;line-height:1.5}
+figcaption{margin-top:.5rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<h1>How to get a crypto wallet statement for USDT (TRC-20)</h1>
+<p class="lead">Your wallet app shows your transfers, but it may not give you a statement you can send to an accountant, a bank or a landlord. There are three ways to get one for USDT on TRON, and all of them need only your public address, the one that starts with T.</p>
+<p class="warn"><strong>Never share your recovery phrase or private key to get a statement.</strong> TRON transfers are public, so nobody needs your keys to read them.</p>
+
+<div class="wrap"><table>
+<tr><th>Way</th><th>You get</th><th>Cost</th></tr>
+<tr><td>Export it yourself</td><td>A CSV that you tidy up</td><td>Free</td></tr>
+<tr><td>Crypto tax software</td><td>A tax report</td><td>Depends on the app</td></tr>
+<tr><td>Our statement tool</td><td>A PDF and a CSV with totals</td><td>$2.02 for up to 1,000 transfers</td></tr>
+</table></div>
+
+<h2>1. Export the transfers yourself</h2>
+<ol>
+<li>Copy your TRON address from your wallet app. Trust Wallet, TronLink and hardware wallets all show it on the receive screen.</li>
+<li>Look the address up on a TRON block explorer and open its token transfers.</li>
+<li>Export them as CSV, keep only the USDT rows, and add up what came in and what went out for your dates.</li>
+</ol>
+<p>This works well for a few transfers. With more, check your totals twice, because a missed row changes them.</p>
+
+<h2>2. Use crypto tax software</h2>
+<p>If you need a tax report and not a statement, some tax apps can read your public address directly. Compare the USDT total with your wallet before you rely on it.</p>
+
+<h2>3. Get a ready PDF statement</h2>
+<p>Our tool takes your address and dates and gives you a PDF and a CSV. The PDF has the total in and out, a table by month, and each transfer with its date and transaction ID, so anyone can check it on the blockchain.</p>
+<figure>
+<img src="example-statement.png" width="910" height="1010" alt="Example PDF: a USDT wallet statement with wallet address, period, total in, total out, a table by month and a list of transfers">
+<figcaption>Example with made-up transfers.</figcaption>
+</figure>
+<p>It costs $2 per wallet for up to 1,000 transfers, then $1.50 for each extra 1,000, plus 2 cents per run. It runs on Apify, so you need an Apify account.</p>
+<p><a class="btn" href="https://apify.com/pavel_ars/usdt-wallet-statement">Get a USDT statement</a></p>
+
+<h2>Questions</h2>
+<h3>Will a bank, landlord or visa office accept it?</h3>
+<p>Ask them first. A wallet statement shows public transfers. It doesn't prove who owns the wallet or why you were paid, so send your contracts and invoices with it.</p>
+<h3>How do I get a statement from Trust Wallet?</h3>
+<p>For USDT on TRON, copy the address that starts with T and use any of the three ways above. The app you use doesn't matter, because the transfers are on the public blockchain.</p>
+<h3>Does the PDF show my balance?</h3>
+<p>No. It shows transfers, total in, total out and the difference between them for your dates.</p>
+<h3>Does it work for USDT on Ethereum or BNB Chain?</h3>
+<p>No, only for USDT on TRON. If your address starts with 0x, it's on another network.</p>
+<h3>Which dates should I pick?</h3>
+<p>Use the period you were asked for.</p>
+
+<footer><small>We make the tool in option 3. This page is general information, not tax or legal advice. It isn't connected to Tether, TRON, Trust Wallet, TronLink or Apify.</small></footer>
+</main>
+</body>
+</html>
